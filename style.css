@@ -1,8 +1,10 @@
 html, body {
   margin: 0;
   padding: 0;
-  background-color: darkcyan;
   display:column;
+  background-image:url(Assets/Background.png);
+  background-repeat: repeat-y;
+  background-size: 100%; 
 }
 
 canvas {
@@ -28,11 +30,20 @@ p1 {
   text-align: center;
 }
 
-p2 {
+.image1 {
+  max-width: 600px;
+  width: 100%;
+  padding: 40px 0px;
   display: block;
-  text-align: center;
-  font-style: normal;
-  color: darkblue;
-  margin-top: 20px;
-  margin-bottom: 40px;
+  margin: auto;
+  --box-size: 150px;
+}
+
+.image2 {
+  max-width: 600px;
+  width: 100%;
+  padding: 40px 0px;
+  display: block;
+  margin: auto;
+  --box-size: 150px;
 }
