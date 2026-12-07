@@ -31,19 +31,23 @@ p1 {
 }
 
 .image1 {
+  transform: rotate(10deg);
   max-width: 600px;
   width: 100%;
-  padding: 40px 0px;
+  padding: 60px;
   display: block;
-  margin: auto;
+  margin-right: 20px;
   --box-size: 150px;
+  margin-left: auto;
 }
 
 .image2 {
-  max-width: 600px;
+  transform: rotate(-15deg);
+  max-width: 400px;
   width: 100%;
-  padding: 40px 0px;
+  padding: 20px;
   display: block;
-  margin: auto;
+  margin-left: 90px;
+  margin-top: 200px;
   --box-size: 150px;
 }
