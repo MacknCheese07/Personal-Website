@@ -35,6 +35,7 @@ p1 {
   max-width: 600px;
   width: 100%;
   padding: 60px;
+  padding-top:300px;
   display: block;
   margin-right: 20px;
   --box-size: 150px;
@@ -45,9 +46,17 @@ p1 {
   transform: rotate(-15deg);
   max-width: 400px;
   width: 100%;
-  padding: 20px;
+  padding-left: 100px;
+  padding-top: 300px;
   display: block;
-  margin-left: 90px;
-  margin-top: 200px;
+  margin-right:auto;
+  --box-size: 150px;
+}
+
+.image3 {
+  max-width: 500px;
+  width: 100%;
+  display: block;
+  margin: auto;
   --box-size: 150px;
 }
