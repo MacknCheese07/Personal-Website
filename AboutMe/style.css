@@ -15,6 +15,33 @@ canvas {
   justify-self: center;
 }
 
+p1 {
+  display: block;
+  padding: 20px;
+  color: whitesmoke;
+  font-style: normal;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: darkslategray
+}
+
+.pages {
+  max-width: 100%;
+  width: 100%;
+  display: block;
+  margin: auto;
+  padding-top: 5%;
+  --box-size: 150px;
+}
+
+.as{
+  max-width: 100%;
+  width: 100%;
+  display: block;
+  padding-top: -20%;
+  --box-size: 150px;
+}
+
 .banner-container {
   position: absolute;
   top: 0;
